@@ -7,3 +7,8 @@ version: 0.1.0
 
 environment:
   sdk: ^3.5.0
+
+flutter:
+  assets:
+    # Intentionally vulnerable: SD011.
+    - .env

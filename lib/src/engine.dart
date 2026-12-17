@@ -199,8 +199,24 @@ class SecurityAuditor {
         } on FileSystemException {
           continue; // Unreadable or non-UTF8 file: nothing a text rule can do.
         }
-        yield ScanFile(path: relative, content: content, kind: kind);
+        yield ScanFile(
+          path: relative,
+          content: content,
+          kind: kind,
+          listFolder: (folder) => _fileNames('${dir.path}/$folder'),
+        );
       }
+    }
+  }
+
+  static List<String> _fileNames(String folder) {
+    try {
+      return [
+        for (final entry in Directory(folder).listSync())
+          if (entry is File) entry.uri.pathSegments.last,
+      ];
+    } on FileSystemException {
+      return const []; // Missing or unreadable folder.
     }
   }
 

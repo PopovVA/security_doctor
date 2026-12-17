@@ -1,0 +1,12 @@
+name: app
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - .env
+    - assets/config/prod.env
+    - path: .env.staging
+      flavors:
+        - staging
+    - assets/dotenv
