@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0](https://github.com/PopovVA/security_doctor/compare/v0.7.0...v0.8.0) (2026-12-17)
+
+
+### Features
+
+* add SD011 for env files bundled as Flutter assets ([#45](https://github.com/PopovVA/security_doctor/issues/45)) ([2877088](https://github.com/PopovVA/security_doctor/commit/28770881c53912e01450b0b8bf6791aa9398aa7f))
+
 ## [0.7.0](https://github.com/PopovVA/security_doctor/compare/v0.6.0...v0.7.0) (2026-09-24)
 
 
