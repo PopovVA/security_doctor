@@ -67,6 +67,7 @@ const Map<ComplianceStandard, Map<String, List<String>>> ruleMappings = {
     'SD008': ['3.3.1'],
     'SD009': ['6.2.4'],
     'SD010': ['6.5.6'],
+    'SD011': ['8.6.2'],
   },
   ComplianceStandard.iso27001: {
     'SD001': ['A.5.17', 'A.8.28'],
@@ -79,6 +80,7 @@ const Map<ComplianceStandard, Map<String, List<String>>> ruleMappings = {
     'SD008': ['A.8.15'],
     'SD009': ['A.8.28'],
     'SD010': ['A.8.9'],
+    'SD011': ['A.5.17', 'A.8.9'],
   },
 };
 
