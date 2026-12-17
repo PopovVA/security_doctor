@@ -11,7 +11,12 @@ enum FileKind {
 
 /// One file handed to rules: relative path, contents and classified kind.
 class ScanFile {
-  ScanFile({required this.path, required this.content, required this.kind});
+  ScanFile({
+    required this.path,
+    required this.content,
+    required this.kind,
+    List<String> Function(String folder)? listFolder,
+  }) : _listFolder = listFolder;
 
   /// Path relative to the audited project root, with forward slashes.
   final String path;
@@ -19,6 +24,13 @@ class ScanFile {
   final String content;
 
   final FileKind kind;
+
+  final List<String> Function(String folder)? _listFolder;
+
+  /// Names of the files directly inside [folder], a path relative to this
+  /// file's own directory. Empty when the folder does not exist or the
+  /// file was not read from disk.
+  List<String> filesIn(String folder) => _listFolder?.call(folder) ?? const [];
 
   List<int>? _lineStarts;
 

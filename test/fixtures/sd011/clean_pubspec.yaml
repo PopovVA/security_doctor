@@ -1,0 +1,17 @@
+name: app
+
+# A comment may mention .env without shipping it.
+dependencies:
+  flutter_dotenv: ^6.0.1
+
+flutter:
+  assets:
+    - assets/images/
+    - assets/environment.json
+    - assets/envelope.svg
+    - .env.example
+    # - .env
+  fonts:
+    - family: Env
+      fonts:
+        - asset: assets/fonts/env.ttf

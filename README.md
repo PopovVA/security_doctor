@@ -98,6 +98,7 @@ informative evidence for audit preparation — not a compliance verdict.
 | SD008 | 3.3.1 | A.8.15 |
 | SD009 | 6.2.4 | A.8.28 |
 | SD010 | 6.5.6 | A.8.9 |
+| SD011 | 8.6.2 | A.5.17, A.8.9 |
 
 ### GitHub Action
 
@@ -175,6 +176,7 @@ security_doctor --path example/vulnerable_app
 | SD008 | Sensitive data in `print`/log output | MASVS-STORAGE-2 | CWE-532 |
 | SD009 | Release build without code shrinking (R8/ProGuard) | MASVS-RESILIENCE-3 | CWE-1269 |
 | SD010 | `get-task-allow` in iOS/macOS entitlements | MASVS-RESILIENCE-2 | CWE-489 |
+| SD011 | Env file (`.env`) bundled as a Flutter asset | MASVS-STORAGE-1 | CWE-538 |
 
 ## Exit codes
 
